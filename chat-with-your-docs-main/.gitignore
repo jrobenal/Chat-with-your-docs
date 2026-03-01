@@ -1,0 +1,11 @@
+# Confidential portfolio data — never commit
+holdings.yaml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Streamlit
+.streamlit/secrets.toml
