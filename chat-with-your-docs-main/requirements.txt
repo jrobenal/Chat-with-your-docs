@@ -1,0 +1,11 @@
+# Portfolio Tracker
+streamlit
+yfinance
+pandas
+plotly
+pyyaml
+
+# Original chat-with-your-docs app
+langchain
+python-docx
+boto3
